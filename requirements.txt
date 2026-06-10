@@ -1,0 +1,13 @@
+opencv-python
+mediapipe==0.10.21
+numpy<2.0.0
+pyautogui
+tensorflow==2.16.1
+pycaw
+screen-brightness-control
+keyboard
+SpeechRecognition
+pyttsx3
+streamlit
+pyaudio
+comtypes
